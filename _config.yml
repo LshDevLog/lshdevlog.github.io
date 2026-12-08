@@ -1,0 +1,11 @@
+title: Dev.log
+description: 개발하며 배우고 기록하는 공간
+author: Your Name
+lang: ko
+timezone: Asia/Seoul
+markdown: kramdown
+highlighter: rouge
+permalink: /posts/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+exclude: [README.md, Gemfile, Gemfile.lock]
