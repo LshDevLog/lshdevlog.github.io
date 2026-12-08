@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<article class="article"><a class="back" href="{{ '/' | relative_url }}">← 전체 포스트</a><div class="eyebrow">{{ page.date | date: '%Y.%m.%d' }} · {{ site.author | escape }}</div><h1>{{ page.title | escape }}</h1><p class="lead">{{ page.description | escape }}</p><div class="tags">{% for tag in page.tags %}<span>#{{ tag | escape }}</span>{% endfor %}</div><hr><aside id="toc" hidden><strong>목차</strong><ol></ol></aside><div class="prose">{{ content }}</div></article>
